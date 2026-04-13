@@ -50,7 +50,7 @@ for (let emp of employees){
     console.log(`Hours: ${emp.hours}`)
     console.log(`Normal: $${emp.normalPay.toFixed(2)}`)
     console.log(`Overtime: $${emp.overtimePay.toFixed(2)}`)
-    console.log(`Total: $${emp.totalPay.toFixed(2)}`)
+    console.log(`Total: $${emp.totalPay.toFixed(2)}`) // lists employee payroll informtion/history
 }
 
 console.log(`Highest Paid: ${highest.name} ($${highest.totalPay.toFixed(2)})`);
