@@ -3,7 +3,7 @@ var readLineSync = require('readline-sync');   // enable reading from the consol
 var currentAvg = readLineSync.questionFloat("What is the average currently? ");
 
 var input = readLineSync.question("Enter exam scores (e.g. 100,90,80): ");
-var scores = input.split(",").map(s => Number(s.trim()));
+var scores = input.split(",").map(s => Number(s));
 
 for (var i = 0; i < scores.length; i++) {
 
